@@ -1,135 +1,30 @@
-# Portfólio Pessoal — Mateus Henrique
+# Portfólio pessoal — Mateus Henrique
 
-Projeto acadêmico desenvolvido para a trilha **Front-end | Design de Experiência**, com foco na criação e prototipação de um portfólio pessoal utilizando o **Figma**.
+Portfólio de um estudante de Engenharia da Computação. O site reúne minha apresentação, as tecnologias que estudo e os projetos que estou desenvolvendo.
 
-O portfólio foi criado para apresentar minha trajetória, habilidades e evolução na área de tecnologia de forma clara, organizada e visualmente consistente.
+A versão deste repositório foi feita com React, TypeScript, Vite e Tailwind CSS. A página inicial permite filtrar tecnologias por categoria. Cada tecnologia aparece em um cartão com ícone, renderizado a partir dos dados do projeto. O React Router conecta a página inicial à página de detalhes do portfólio.
 
-## Projeto
+## Como rodar
 
-Como ainda estou construindo meus primeiros projetos, utilizei o próprio desenvolvimento deste portfólio como meu primeiro projeto acadêmico.
+Com Node.js 22.22 ou mais recente instalado, abra o terminal na pasta do projeto e execute:
 
-A proposta foi criar uma interface que pudesse evoluir junto com minha formação, permitindo adicionar novos projetos e experiências ao longo do tempo.
-
-### Acesse o portfólio
-
-[Visualizar o portfólio publicado](https://luxury-etch-26505234.figma.site)
-
-[Visualizar a página individual do projeto](https://luxury-etch-26505234.figma.site/projetos/portfolio-pessoal)
-
-## Estrutura
-
-O portfólio contém:
-
-- apresentação pessoal;
-- seção sobre mim;
-- stacks e habilidades;
-- projeto em destaque;
-- página individual do projeto;
-- processo de desenvolvimento;
-- seção sobre evolução e aprendizado;
-- contato.
-
-## Objetivo
-
-O objetivo foi desenvolver uma experiência de portfólio simples, moderna e organizada, capaz de apresentar minha identidade e meu momento atual de formação.
-
-Além da parte visual, o projeto foi pensado para trabalhar organização de conteúdo, hierarquia de informações e navegação entre as telas.
-
-## Ferramentas e conceitos utilizados
-
-Na construção do projeto foram utilizados:
-
-- Figma;
-- Figma Make;
-- UX/UI Design;
-- prototipação;
-- design responsivo;
-- hierarquia visual;
-- tipografia;
-- composição;
-- organização de conteúdo.
-
-## Tecnologias em aprendizado
-
-Também fazem parte da minha formação:
-
-- HTML;
-- CSS;
-- JavaScript;
-- React;
-- n8n;
-- Python;
-- Java;
-- Git.
-
-## Processo de desenvolvimento
-
-O processo foi organizado em quatro etapas.
-
-### 1. Pesquisa
-
-Busca por referências visuais, entendimento da proposta e definição dos principais objetivos do portfólio.
-
-### 2. Planejamento
-
-Organização das informações, definição das seções e estruturação do conteúdo.
-
-### 3. Design e desenvolvimento
-
-Definição da identidade visual, tipografia, cores, composição e prototipação das telas no Figma.
-
-### 4. Evolução
-
-Revisão do conteúdo, testes de navegação e refinamento da experiência visual.
-
-## Aprendizados
-
-Durante o desenvolvimento do projeto, pratiquei conceitos de:
-
-- hierarquia visual;
-- tipografia;
-- composição;
-- organização de conteúdo;
-- prototipação;
-- navegação entre telas;
-- design responsivo;
-- experiência do usuário.
-
-## Telas do projeto
-
-### Página inicial
-
-![Página inicial do portfólio](images/home.png)
-
-### Projetos selecionados
-
-![Seção de projetos](images/projetos.png)
-
-### Sobre mim e habilidades
-
-![Seção sobre mim e habilidades](images/sobre-mim.jpeg)
-
-### Processo de desenvolvimento
-
-![Seção sobre o processo de desenvolvimento](images/processo.jpeg)
-
-### Contato
-
-![Seção de contato](images/contato.jpeg)
-
-## Estrutura do repositório
-
-```text
-portfolio-pessoal/
-├── README.md
-└── images/
-    ├── home.png
-    ├── projetos.png
-    ├── sobre-mim.jpeg
-    ├── processo.jpeg
-    └── contato.jpeg
+```bash
+npm ci
+npm run dev
 ```
 
----
+Abra o endereço exibido no terminal. Para gerar a versão de produção, execute `npm run build`. A pasta `dist/` será criada localmente.
 
-Desenvolvido por **Mateus Henrique**.
+## Onde está o código
+
+- `src/pages/` contém a página inicial, os detalhes do projeto e a página de erro.
+- `src/components/SkillsSection.tsx` contém o filtro e os cartões de tecnologias.
+- `src/data/portfolio.ts` reúne as tecnologias, as imagens e as informações do projeto.
+- `src/routes.tsx` define as rotas do site.
+- `public/images/` contém as capturas do protótipo.
+
+## Protótipo no Figma
+
+O projeto começou como um protótipo acadêmico para a trilha **Front-end | Design de Experiência**. [Veja o protótipo original](https://luxury-etch-26505234.figma.site) ou [a página de detalhes no protótipo](https://luxury-etch-26505234.figma.site/projetos/portfolio-pessoal).
+
+![Tela inicial do protótipo](public/images/home.png)
