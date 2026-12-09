@@ -4,7 +4,8 @@ Portfólio de um estudante de Engenharia da Computação. O site reúne minha ap
 
 ## Acesso
 
-- **Deploy na Vercel:** aguardando a publicação.
+- **Deploy na Vercel:** [abrir o portfólio](https://portfoliomat-three.vercel.app/)
+- [Abrir a página de detalhes do projeto](https://portfoliomat-three.vercel.app/projetos/portfolio-pessoal)
 - [Código no GitHub](https://github.com/slmatlive/portfoliomat)
 - [Protótipo original no Figma](https://luxury-etch-26505234.figma.site)
 
