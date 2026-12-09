@@ -9,7 +9,7 @@ export default function SiteHeader() {
         </Link>
         <nav aria-label="Navegação principal" className="flex gap-5 text-sm text-zinc-400 md:gap-8">
           <Link className="no-underline transition hover:text-white" to="/#tecnologias">Tecnologias</Link>
-          <Link className="no-underline transition hover:text-white" to="/#projetos">Projeto</Link>
+          <Link className="no-underline transition hover:text-white" to="/#projetos">Projetos</Link>
           <Link className="no-underline transition hover:text-white" to="/#sobre">Sobre</Link>
         </nav>
       </div>

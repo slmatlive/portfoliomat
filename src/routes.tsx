@@ -17,7 +17,7 @@ export const router = createBrowserRouter([
     Component: PortfolioLayout,
     children: [
       { path: "/", Component: HomePage },
-      { path: "/projetos/portfolio-pessoal", Component: ProjectPage },
+      { path: "/projetos/:slug", Component: ProjectPage },
       { path: "*", Component: NotFoundPage },
     ],
   },

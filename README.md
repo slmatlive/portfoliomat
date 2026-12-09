@@ -1,11 +1,13 @@
 # Portfólio pessoal — Mateus Henrique
 
-Portfólio de um estudante de Engenharia da Computação. O site reúne minha apresentação, as tecnologias que estou estudando e meus projetos. A seção de tecnologias tem filtros por categoria e o cartão do portfólio abre uma página com os detalhes do projeto.
+Portfólio de um estudante de Engenharia da Computação. O site reúne minha apresentação, as tecnologias que estou estudando e meus projetos. A seção de tecnologias tem filtros por categoria e cada projeto tem uma página com detalhes e imagens.
 
 ## Acesso
 
 - **Deploy na Vercel:** [abrir o portfólio](https://portfoliomat-three.vercel.app/)
-- [Abrir a página de detalhes do projeto](https://portfoliomat-three.vercel.app/projetos/portfolio-pessoal)
+- [Evereste Port Control](https://portfoliomat-three.vercel.app/projetos/evereste-port-control)
+- [ADEQUA STC](https://portfoliomat-three.vercel.app/projetos/adequa-stc)
+- [Portfólio Pessoal](https://portfoliomat-three.vercel.app/projetos/portfolio-pessoal)
 - [Código no GitHub](https://github.com/slmatlive/portfoliomat)
 - [Protótipo original no Figma](https://luxury-etch-26505234.figma.site)
 
@@ -54,6 +56,8 @@ O build é gerado em `dist/`.
 | Rota | Conteúdo |
 | --- | --- |
 | `/` | Apresentação, filtro de tecnologias, projeto e contato |
+| `/projetos/evereste-port-control` | Protótipo de credenciamento institucional para gestão portuária |
+| `/projetos/adequa-stc` | Protótipo de cadastro, inventário de dados e gestão de riscos |
 | `/projetos/portfolio-pessoal` | Descrição e imagens do projeto acadêmico |
 
 Na Vercel, o arquivo `vercel.json` direciona as rotas da aplicação para `index.html`. O React Router lê a URL e abre a página correspondente, inclusive quando alguém abre ou atualiza um link direto.

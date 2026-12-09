@@ -4,7 +4,7 @@ import ProjectCard from "../components/ProjectCard";
 import SiteFooter from "../components/SiteFooter";
 import SiteHeader from "../components/SiteHeader";
 import SkillsSection from "../components/SkillsSection";
-import { portfolioProject } from "../data/portfolio";
+import { projects } from "../data/projects";
 
 export default function HomePage() {
   return (
@@ -26,7 +26,7 @@ export default function HomePage() {
           </p>
           <div className="mt-9 flex flex-wrap gap-3">
             <a href="#projetos" className="inline-flex items-center gap-2 rounded-lg bg-violet-500 px-5 py-3 text-sm font-semibold text-white no-underline transition hover:bg-violet-400">
-              Ver projeto <FiArrowDown aria-hidden="true" />
+              Ver projetos <FiArrowDown aria-hidden="true" />
             </a>
             <a href="https://github.com/slmatlive" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-5 py-3 text-sm font-medium text-zinc-200 no-underline transition hover:border-white/40 hover:bg-white/5">
               <FiGithub aria-hidden="true" /> GitHub <FiArrowUpRight aria-hidden="true" />
@@ -38,10 +38,11 @@ export default function HomePage() {
 
         <section id="projetos" className="mx-auto max-w-6xl px-6 py-20 md:px-12 md:py-24">
           <div className="mb-8">
-            <p className="mb-3 font-mono text-xs uppercase tracking-[.2em] text-violet-300">Projeto</p>
-            <h2 className="text-3xl font-semibold tracking-tight text-white md:text-4xl">Um pouco do que estou criando</h2>
+            <h2 className="text-3xl font-semibold tracking-tight text-white md:text-4xl">Projetos</h2>
           </div>
-          <ProjectCard project={portfolioProject} />
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {projects.map((project) => <ProjectCard key={project.slug} project={project} />)}
+          </div>
           <GitHubProfile />
         </section>
 

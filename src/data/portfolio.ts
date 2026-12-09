@@ -40,39 +40,3 @@ export const skills: Skill[] = [
   { name: "Figma", category: "Ferramentas", icon: SiFigma, color: "#a259ff" },
   { name: "n8n", category: "Ferramentas", icon: SiN8N, color: "#ea4b71" },
 ];
-
-export type PortfolioProject = {
-  title: string;
-  category: string;
-  description: string;
-  image: string;
-  imageAlt: string;
-  path: string;
-  technologies: string[];
-};
-
-export const portfolioProject: PortfolioProject = {
-  title: "Portfólio Pessoal",
-  category: "Projeto acadêmico · UX/UI",
-  description: "Protótipo criado no Figma para apresentar minha trajetória e evolução na área de tecnologia.",
-  image: "/images/home.png",
-  imageAlt: "Prévia do protótipo do portfólio pessoal",
-  path: "/projetos/portfolio-pessoal",
-  technologies: ["Figma", "UX/UI", "Prototipação"],
-};
-
-export const projectTools = ["Figma", "UX/UI", "Prototipação", "Design responsivo"];
-
-export const projectStory = [
-  { title: "O desafio", text: "Criar um espaço simples para apresentar minha trajetória, meus estudos e projetos de tecnologia." },
-  { title: "A proposta", text: "Organizar o conteúdo com uma linguagem visual editorial, navegação direta e atenção à leitura em diferentes telas." },
-  { title: "O que aprendi", text: "O projeto me ajudou a praticar hierarquia visual, organização de conteúdo e prototipação de interfaces." },
-];
-
-export const projectGallery = [
-  { src: "/images/home.png", alt: "Tela inicial do protótipo do portfólio pessoal" },
-  { src: "/images/projetos.png", alt: "Seção de projetos do protótipo" },
-  { src: "/images/sobre-mim.jpeg", alt: "Seção sobre mim do protótipo" },
-  { src: "/images/processo.jpeg", alt: "Seção sobre o processo de desenvolvimento" },
-  { src: "/images/contato.jpeg", alt: "Seção de contato do protótipo" },
-];
