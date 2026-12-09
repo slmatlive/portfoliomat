@@ -1,10 +1,24 @@
-import { createBrowserRouter } from "react-router";
+import { createBrowserRouter, Outlet, ScrollRestoration } from "react-router";
 import HomePage from "./pages/HomePage";
 import NotFoundPage from "./pages/NotFoundPage";
 import ProjectPage from "./pages/ProjectPage";
 
+function PortfolioLayout() {
+  return (
+    <>
+      <Outlet />
+      <ScrollRestoration />
+    </>
+  );
+}
+
 export const router = createBrowserRouter([
-  { path: "/", Component: HomePage },
-  { path: "/projetos/portfolio-pessoal", Component: ProjectPage },
-  { path: "*", Component: NotFoundPage },
+  {
+    Component: PortfolioLayout,
+    children: [
+      { path: "/", Component: HomePage },
+      { path: "/projetos/portfolio-pessoal", Component: ProjectPage },
+      { path: "*", Component: NotFoundPage },
+    ],
+  },
 ]);
