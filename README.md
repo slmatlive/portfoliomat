@@ -1,30 +1,64 @@
 # Portfólio pessoal — Mateus Henrique
 
-Portfólio de um estudante de Engenharia da Computação. O site reúne minha apresentação, as tecnologias que estudo e os projetos que estou desenvolvendo.
+Portfólio de um estudante de Engenharia da Computação. O site reúne minha apresentação, as tecnologias que estou estudando e meus projetos. A seção de tecnologias tem filtros por categoria e o cartão do portfólio abre uma página com os detalhes do projeto.
 
-A versão deste repositório foi feita com React, TypeScript, Vite e Tailwind CSS. A página inicial permite filtrar tecnologias por categoria. Cada tecnologia aparece em um cartão com ícone, renderizado a partir dos dados do projeto. O React Router conecta a página inicial à página de detalhes do portfólio.
+## Acesso
 
-## Como rodar
+- **Deploy na Vercel:** aguardando a publicação.
+- [Código no GitHub](https://github.com/slmatlive/portfoliomat)
+- [Protótipo original no Figma](https://luxury-etch-26505234.figma.site)
 
-Com Node.js 22.22 ou mais recente instalado, abra o terminal na pasta do projeto e execute:
+## Telas
+
+### Desktop
+
+![Página inicial do portfólio no computador](docs/portfolio-desktop.jpg)
+
+### Mobile
+
+![Filtro de tecnologias com a categoria Linguagens selecionada no celular](docs/portfolio-mobile.jpg)
+
+## Tecnologias
+
+- **React e TypeScript:** componentes, props e estado do filtro.
+- **Tailwind CSS:** tema escuro e adaptação da interface ao tamanho da tela.
+- **React Router:** navegação entre a página inicial e os detalhes do projeto.
+- **Vite e ESLint:** ambiente de desenvolvimento, build e análise do código.
+
+## API pública
+
+O cartão **Meu GitHub** consulta `https://api.github.com/users/slmatlive` e exibe a quantidade de repositórios públicos do perfil. A consulta acontece no navegador, sem token. O componente valida o número recebido, mostra o estado de carregamento e oferece uma nova tentativa se a consulta falhar. O link para o perfil fica disponível mesmo se a API estiver indisponível.
+
+## Como rodar no computador
+
+Use o Node.js 22.22 ou mais recente. Clone o repositório, abra a pasta do projeto no terminal e execute:
 
 ```bash
 npm ci
 npm run dev
 ```
 
-Abra o endereço exibido no terminal. Para gerar a versão de produção, execute `npm run build`. A pasta `dist/` será criada localmente.
+Abra o endereço exibido no terminal. Para verificar e compilar o projeto:
 
-## Onde está o código
+```bash
+npm run lint
+npm run build
+npm run preview
+```
 
-- `src/pages/` contém a página inicial, os detalhes do projeto e a página de erro.
-- `src/components/SkillsSection.tsx` contém o filtro e os cartões de tecnologias.
-- `src/data/portfolio.ts` reúne as tecnologias, as imagens e as informações do projeto.
-- `src/routes.tsx` define as rotas do site.
-- `public/images/` contém as capturas do protótipo.
+O build é gerado em `dist/`.
 
-## Protótipo no Figma
+## Rotas e publicação
 
-O projeto começou como um protótipo acadêmico para a trilha **Front-end | Design de Experiência**. [Veja o protótipo original](https://luxury-etch-26505234.figma.site) ou [a página de detalhes no protótipo](https://luxury-etch-26505234.figma.site/projetos/portfolio-pessoal).
+| Rota | Conteúdo |
+| --- | --- |
+| `/` | Apresentação, filtro de tecnologias, projeto e contato |
+| `/projetos/portfolio-pessoal` | Descrição e imagens do projeto acadêmico |
 
-![Tela inicial do protótipo](public/images/home.png)
+Na Vercel, o arquivo `vercel.json` direciona as rotas da aplicação para `index.html`. O React Router lê a URL e abre a página correspondente, inclusive quando alguém abre ou atualiza um link direto.
+
+## Reflexão
+
+Ter um projeto publicado e documentado no meu portfólio mostra que eu consigo acompanhar o trabalho desde o protótipo até uma versão que outras pessoas podem acessar. Também me ajuda a receber comentários e a registrar decisões para quando eu voltar ao código.
+
+O README costuma ser o primeiro lugar que um recrutador consulta porque aparece na entrada do repositório. Nele, a pessoa consegue entender rapidamente o que o projeto resolve, ver as tecnologias usadas e abrir o site publicado. Se quiser conferir o código ou rodar o projeto, já encontra as instruções no mesmo lugar.

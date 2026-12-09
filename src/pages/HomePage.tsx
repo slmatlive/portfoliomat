@@ -1,4 +1,5 @@
 import { FiArrowDown, FiArrowUpRight, FiGithub, FiMail } from "react-icons/fi";
+import GitHubProfile from "../components/GitHubProfile";
 import ProjectCard from "../components/ProjectCard";
 import SiteFooter from "../components/SiteFooter";
 import SiteHeader from "../components/SiteHeader";
@@ -41,6 +42,7 @@ export default function HomePage() {
             <h2 className="text-3xl font-semibold tracking-tight text-white md:text-4xl">Um pouco do que estou criando</h2>
           </div>
           <ProjectCard project={portfolioProject} />
+          <GitHubProfile />
         </section>
 
         <section id="sobre" className="border-t border-white/10 bg-[#111114] px-6 py-20 md:px-12 md:py-24">
